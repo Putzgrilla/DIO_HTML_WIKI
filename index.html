@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - WikiDIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGO -->
+    <div>
+        <div class="logo">
+            <img src="https://pt.wikipedia.org/static/images/icons/wikipedia.png" width="60" alt="WikiDIO Logo">
+            <strong style="font-size: 24px; margin-left: 10px;">WikiDIO</strong>
+        </div>
+    </div>
+
+    <!-- BARRA DE NAVEGACAO -->
+    <div class="bar">
+        <nav>
+            <a href="index.html">Pagina Principal</a>
+            <a href="internet.html">Historia da Internet</a>
+            <a href="computadores.html">Computadores</a>
+        </nav>
+    </div>
+
+    <!-- CONTEUDO -->
+    <div class="content">
+
+        <!-- SIDEBAR ESQUERDA -->
+        <div class="sidebar">
+            <h2>Outros artigos</h2>
+            <ul>
+                <li><a href="internet.html">Historia da Internet</a></li>
+                <li><a href="computadores.html">Computadores</a></li>
+                <li><a href="#introducao">Introducao ao HTML</a></li>
+                <li><a href="#historia">Historia do HTML</a></li>
+                <li><a href="#versoes">Versoes</a></li>
+                <li><a href="#estrutura">Estrutura basica</a></li>
+                <li><a href="#tags">Principais tags</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#referencias">Referencias</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTEUDO PRINCIPAL -->
+        <div class="main">
+
+            <h1 id="introducao">HTML</h1>
+
+            <p>
+                O <strong>HTML</strong> (<abbr title="HyperText Markup Language">HTML</abbr>) e a linguagem de marcacao padrao para criar paginas web. Com o HTML e possivel estruturar o conteudo de uma pagina, como titulos, paragrafos, imagens, links e muito mais.
+            </p>
+
+            <p>
+                O HTML nao e uma linguagem de programacao; e uma <i>linguagem de marcacao</i> que define a estrutura do seu conteudo. O HTML consiste em uma serie de elementos que voce usa para delimitar diferentes partes do conteudo para que este apare~a ou aja de certa maneira.
+            </p>
+
+            <!-- Tabela informativa flutuada a direita -->
+            <table>
+                <caption>Ficha tecnica</caption>
+                <tr>
+                    <th>Paradigma</th>
+                    <td>Linguagem de marcacao</td>
+                </tr>
+                <tr>
+                    <th>Criado por</th>
+                    <td>Tim Berners-Lee</td>
+                </tr>
+                <tr>
+                    <th>Ano</th>
+                    <td>1991</td>
+                </tr>
+                <tr>
+                    <th>Versao atual</th>
+                    <td>HTML5 (2014)</td>
+                </tr>
+                <tr>
+                    <th>Extensao de arquivo</th>
+                    <td>.html / .htm</td>
+                </tr>
+                <tr>
+                    <th>Mantido por</th>
+                    <td><abbr title="World Wide Web Consortium">W3C</abbr> e WHATWG</td>
+                </tr>
+            </table>
+
+            <hr>
+
+            <h2 id="historia">Historia do HTML</h2>
+
+            <p>
+                O HTML foi criado por <strong>Tim Berners-Lee</strong> em 1991, enquanto trabalhava no <abbr title="Conseil Europeen pour la Recherche Nucleaire">CERN</abbr>, na Suica. A ideia original era criar um sistema de hipertexto para facilitar o compartilhamento de documentos entre pesquisadores ao redor do mundo.
+            </p>
+
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tim_Berners-Lee_%28cropped%29.jpg/220px-Tim_Berners-Lee_%28cropped%29.jpg" width="180" alt="Tim Berners-Lee">
+                <figcaption>Tim Berners-Lee, criador do HTML</figcaption>
+            </figure>
+
+            <p>
+                O primeiro documento HTML publicamente disponivel foi descrito em um documento chamado <i>"HTML Tags"</i>, proposto pela primeira vez na internet por Tim em fins de 1991. Ele descrevia 18 elementos que compunham o design inicial e relativamente simples do HTML.
+            </p>
+
+            <blockquote>
+                "A Web nao e para mim contemplar. A Web e para nos, as pessoas." - Tim Berners-Lee
+            </blockquote>
+
+            <hr>
+
+            <h2 id="versoes">Versoes do HTML</h2>
+
+            <p>Ao longo dos anos, o HTML passou por diversas versoes, cada uma adicionando novos recursos e elementos:</p>
+
+            <ol>
+                <li><strong>HTML 1.0</strong> (1991) - Versao inicial, muito simples, com poucos elementos.</li>
+                <li><strong>HTML 2.0</strong> (1995) - Primeira versao padronizada pelo <abbr title="Internet Engineering Task Force">IETF</abbr>.</li>
+                <li><strong>HTML 3.2</strong> (1997) - Adicionou suporte a tabelas, applets e textos em volta de imagens.</li>
+                <li><strong>HTML 4.0</strong> (1997) - Separacao entre estrutura e apresentacao, introducao do CSS.</li>
+                <li><strong>HTML 4.01</strong> (1999) - Correcoes e melhorias do HTML 4.0.</li>
+                <li><strong>XHTML 1.0</strong> (2000) - Reformulacao do HTML 4 como aplicacao XML.</li>
+                <li><strong>HTML5</strong> (2014) - Grande reformulacao, com suporte nativo a audio, video, canvas e muito mais.</li>
+            </ol>
+
+            <hr>
+
+            <h2 id="estrutura">Estrutura Basica de um Documento HTML</h2>
+
+            <p>Todo documento HTML segue uma estrutura basica padrao. Os elementos principais sao:</p>
+
+            <ul>
+                <li><strong>&lt;!DOCTYPE html&gt;</strong> - Declara o tipo do documento como HTML5.</li>
+                <li><strong>&lt;html&gt;</strong> - Elemento raiz que envolve todo o conteudo da pagina.</li>
+                <li><strong>&lt;head&gt;</strong> - Contem meta-informacoes sobre o documento, como titulo e links para CSS.</li>
+                <li><strong>&lt;title&gt;</strong> - Define o titulo da pagina exibido na aba do navegador.</li>
+                <li><strong>&lt;body&gt;</strong> - Contem todo o conteudo visivel da pagina.</li>
+            </ul>
+
+            <hr>
+
+            <h2 id="tags">Principais Tags HTML</h2>
+
+            <h3>Tags de texto</h3>
+
+            <p>As tags de texto sao usadas para formatar e estruturar o conteudo escrito de uma pagina:</p>
+
+            <table>
+                <caption>Tags de texto</caption>
+                <tr>
+                    <th>Tag</th>
+                    <th>Descricao</th>
+                </tr>
+                <tr>
+                    <td>&lt;h1&gt; a &lt;h6&gt;</td>
+                    <td>Titulos de nivel 1 ao 6</td>
+                </tr>
+                <tr>
+                    <td>&lt;p&gt;</td>
+                    <td>Paragrafo</td>
+                </tr>
+                <tr>
+                    <td>&lt;strong&gt;</td>
+                    <td>Texto em negrito com importancia semantica</td>
+                </tr>
+                <tr>
+                    <td>&lt;em&gt;</td>
+                    <td>Texto em italico com enfase semantica</td>
+                </tr>
+                <tr>
+                    <td>&lt;mark&gt;</td>
+                    <td>Texto destacado como marca-texto</td>
+                </tr>
+                <tr>
+                    <td>&lt;del&gt;</td>
+                    <td>Texto riscado indicando remocao</td>
+                </tr>
+                <tr>
+                    <td>&lt;sub&gt; e &lt;sup&gt;</td>
+                    <td>Subscrito e sobrescrito</td>
+                </tr>
+                <tr>
+                    <td>&lt;abbr&gt;</td>
+                    <td>Abreviacao com tooltip explicativo</td>
+                </tr>
+            </table>
+
+            <h3>Tags de midia</h3>
+
+            <p>O HTML5 trouxe suporte nativo a midias diretamente no navegador, sem necessidade de plugins:</p>
+
+            <ul>
+                <li><strong>&lt;img&gt;</strong> - Exibe uma imagem.</li>
+                <li><strong>&lt;audio&gt;</strong> - Incorpora um arquivo de audio.</li>
+                <li><strong>&lt;video&gt;</strong> - Incorpora um arquivo de video.</li>
+                <li><strong>&lt;iframe&gt;</strong> - Incorpora outro documento HTML dentro da pagina.</li>
+                <li><strong>&lt;figure&gt;</strong> e <strong>&lt;figcaption&gt;</strong> - Imagem com legenda semantica.</li>
+            </ul>
+
+            <h3>Tags semanticas</h3>
+
+            <p>
+                O <mark>HTML5 introduziu tags semanticas</mark> que dao significado ao conteudo, facilitando a leitura por navegadores, leitores de tela e mecanismos de busca:
+            </p>
+
+            <ul>
+                <li><strong>&lt;header&gt;</strong> - Cabecalho da pagina ou de uma secao.</li>
+                <li><strong>&lt;nav&gt;</strong> - Bloco de navegacao.</li>
+                <li><strong>&lt;main&gt;</strong> - Conteudo principal da pagina.</li>
+                <li><strong>&lt;section&gt;</strong> - Secao tematica do documento.</li>
+                <li><strong>&lt;article&gt;</strong> - Conteudo independente e autossuficiente.</li>
+                <li><strong>&lt;aside&gt;</strong> - Conteudo lateral relacionado ao principal.</li>
+                <li><strong>&lt;footer&gt;</strong> - Rodape da pagina ou secao.</li>
+            </ul>
+
+            <hr>
+
+            <h2 id="curiosidades">Curiosidades</h2>
+
+            <ul>
+                <li>O HTML nao e case-sensitive, mas e uma boa pratica escrever as tags em letras minusculas.</li>
+                <li>A primeira pagina web do mundo ainda esta no ar: <a href="http://info.cern.ch" target="_blank">info.cern.ch</a></li>
+                <li>O HTML5 e suportado por todos os navegadores modernos sem necessidade de plugins.</li>
+                <li>Existem mais de <strong>100 tags</strong> definidas na especificacao do HTML5.</li>
+                <li>O HTML puro define apenas estrutura; a aparencia visual e controlada pelo <abbr title="Cascading Style Sheets">CSS</abbr>.</li>
+            </ul>
+
+            <hr>
+
+            <h2 id="referencias">Referencias</h2>
+
+            <ul>
+                <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools - HTML Tutorial</a></li>
+                <li><a href="https://html.spec.whatwg.org/" target="_blank">WHATWG - Especificacao HTML Living Standard</a></li>
+                <li><a href="https://www.w3.org/TR/html52/" target="_blank">W3C - HTML 5.2 Specification</a></li>
+            </ul>
+
+        </div>
+
+        <!-- ANCORAS DIREITA -->
+        <div class="anchors">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#introducao">Introducao</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#versoes">Versoes</a></li>
+                <li><a href="#estrutura">Estrutura basica</a></li>
+                <li><a href="#tags">Principais tags</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#referencias">Referencias</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>WikiDIO - Enciclopedia livre de tecnologia</p>
+        <p><small>Este projeto foi desenvolvido como desafio da Trilha HTML da <a href="https://www.dio.me" target="_blank">DIO - Digital Innovation One</a></small></p>
+    </div>
+
+</body>
+</html>
